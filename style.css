@@ -1,0 +1,107 @@
+/*
+Source - https://stackoverflow.com/a
+*/
+
+@import url('https://fonts.googleapis.com/css?family=Open+Sans&display=swap');
+
+
+.root{
+    ---white: #fff;
+    ---black:#1c2b2d;
+    ---light-blue:var(---light-blue);
+    ---blue:#313245;
+    ---color-primary: #235632;
+    ---color-sec:#21128882;
+    ---grey:#eee;
+    ---dark-grey:#212122;
+
+
+}
+*
+{
+    margin: 0;
+    padding : 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 10px;
+
+}
+body{
+    background-color: yellowgreen;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    font-size: 1.6rem;
+    line-height: 1.5;
+
+}
+.container{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.Quiz {
+    width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 10px 50px 50px 50px;
+    border:4px var(---color-sec);
+    border-radius: 5px;
+}
+.Quiz h1 {
+    background-color:red;
+    font-size: 2rem;
+    text-align: center;
+    color: #eee;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 2rem;
+    border-radius: 3px;
+}
+.quiz-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.quiz-header #progress{
+    color:yellow;
+    font-size: 1.6rem;
+    font-weight: 700;
+
+
+}
+.quiz-header #count-down{
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: yellow;
+    padding: 3px;
+    margin: 0%;
+    color: black;
+    border-radius: 5px;
+}
+.Quiz #question {
+    font-size: 1.8rem;;
+
+
+}
+.buttons{
+   margin: 1.5rem 0 4rem 0; 
+}
+.btn{
+    text-align: left;
+    background-color: #ddd;
+    width: 100%;
+    font-size: 1rem;
+    color: #313245;
+    border: 1px solid brown;
+    border-radius: 5px;
+    margin: 5px 0;
+    padding: 1rem;
+    outline: none;
+}
